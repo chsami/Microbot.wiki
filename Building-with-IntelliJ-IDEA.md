@@ -15,17 +15,15 @@
 
 For working with this project, [IntelliJ IDEA](https://www.jetbrains.com/idea/download) is our recommended IDE and the one used by most collaborators. The free community edition has everything you'll need to start testing and contributing real improvements to the project.
 
-You can build RuneLite locally using [JDK 11](https://adoptium.net/temurin/releases/?version=11). We recommend installing the JDK through IntelliJ and selecting vendor `Eclipse Temurin (AdoptOpenJDK HotSpot)` version `11`. The codebase supports language features up to Java 11.
+You can build Microbolocally using [JDK 11](https://adoptium.net/temurin/releases/?version=11). We recommend installing the JDK through IntelliJ and selecting vendor `Eclipse Temurin (AdoptOpenJDK HotSpot)` version `11`. The codebase supports language features up to Java 11.
 
 ## Importing the project
 
-After launching IntelliJ IDEA for first time, you will see IntelliJ welcome window. You will now need to clone RuneLite repository from git:
+After launching IntelliJ IDEA for first time, you will see IntelliJ welcome window. You will now need to clone Microbot repository from git:
 
 ![welcome-import-git](https://i.imgur.com/bALnvDY.png)
 
-After clicking on that you will be greeted with prompt. You can either enter the RuneLite repository `https://github.com/runelite/runelite` or your own GitHub fork, if you've created one.
-
-**NOTE**: If you plan to make a Pull Request, you must fork the RuneLite repository, and clone from your fork.
+After clicking on that you will be greeted with prompt. You can either enter the Microbot repository `https://github.com/chsami/microbot.git` or your own GitHub fork, if you've created one.
 
 The prompt should look something like this (if you have issues with finding git.exe see [Troubleshooting](#troubleshooting) section):
 
@@ -45,9 +43,11 @@ If everything went well, you should be able to see something like this:
 
 ## Building the project
 
+**Microbot is based on Runelite.**
+
 RuneLite is using [Maven](https://maven.apache.org/) as build tool. It is used for dependency management, resource generation, running tests and any other tooling needed to properly build, run and deploy RuneLite.
 
-So, to actually run RuneLite, we first need to invoke Maven.
+So, to actually run Microbot, we first need to invoke Maven.
 
 Locate *Maven* on right-side of the screen until you open something like this:
 
