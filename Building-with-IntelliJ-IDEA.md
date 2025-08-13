@@ -10,6 +10,7 @@
   - [Missing git](#missing-git)
   - [Missing JDK](#missing-jdk)
   - [Client failing to start](#client-failing-to-start)
+  - [Developing with Jagex Account](#developing-with-jagex-account)
 
 # Getting started
 
@@ -90,11 +91,15 @@ If you are getting error about `git.exe` (or `git` on linux and mac) missing, yo
 
 If you are getting errors about missing JDK, make sure to install JDK 11 (see start of this page) and then navigate to *File* -> *Project Structure* like this:
 
-![missing-jdk-project-structure](https://i.imgur.com/IzAKzOH.png)
+![missing-jdk-project-structure](https://github.com/user-attachments/assets/4ff8a84e-5fee-4bda-9915-8f4e23733db3)
 
 Then press *+* button and *Add JDK* and locate directory of your installed JDK:
 
-![missing-jdk-add](https://i.imgur.com/ZRHDAk3.png)
+![missing-jdk-add](https://github.com/user-attachments/assets/140cef9f-355e-47b4-94bb-0d1b2c363d81)
+
+Additionally to avoid possible problems, selected the downloaded JDK version on the Run configuration:
+
+![missing-jdk-run-config](https://github.com/user-attachments/assets/8f11a472-578d-4458-831d-de680bbaea54)
 
 ## Client failing to start
 
@@ -120,6 +125,12 @@ or update the project from IntelliJ:
 #### Make sure IntelliJ is picking up changes from Maven
 
 If you are unsure, run: *Maven Projects* > *Reimport all maven projects* in IntelliJ (or *Ctrl* + *Shift* + *A* and type *Reimport all maven project*).
+
+## Developing with Jagex Account
+
+By default the Run configuration is set to launch the client with `-clean-jagex-launcher` argument, which cleans your Jagex session file from the system on launch, if you want to develop with a Jagex account, remove the argument as follows:
+
+![removing-clean-jagex-arg](https://github.com/user-attachments/assets/e6530752-c5d1-47fe-a2d4-f0fa14e529fd)
 
 Happy development!
 
