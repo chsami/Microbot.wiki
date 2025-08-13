@@ -11,6 +11,7 @@
   - [Missing JDK](#missing-jdk)
   - [Client failing to start](#client-failing-to-start)
   - [Developing with Jagex Account](#developing-with-jagex-account)
+  - [JDKs 16+](#jdks-16)
 
 # Getting started
 
@@ -134,8 +135,7 @@ By default the Run configuration is set to launch the client with `-clean-jagex-
 
 Happy development!
 
-<!-- omit in toc -->
-#### JDKs 16+
+## JDKs 16+
 
 You have to add the following extra VM arguments in order to use these java versions:
 
